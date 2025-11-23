@@ -1,0 +1,147 @@
+/* ============================================
+   DELIVERY DASHBOARD - BEAUTIFUL DESIGN
+   ============================================ */
+
+.delivery-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 50%, #f5f5f5 100%);
+}
+
+.available-orders,
+.my-deliveries {
+  padding: 20px 0;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.available-orders h2,
+.my-deliveries h2 {
+  color: #1a1a1a;
+  font-size: 36px;
+  margin-bottom: 30px;
+  font-weight: 800;
+}
+
+.delivery-order-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+  animation: scaleIn 0.5s ease-out;
+}
+
+.delivery-order-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #1a1a1a, #4a4a4a, #6b6b6b);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.delivery-order-card:hover::before {
+  transform: scaleX(1);
+}
+
+.delivery-order-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.delivery-order-card .order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid #f5f7fa;
+}
+
+.delivery-order-card .order-header h3 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #333;
+  margin: 0;
+}
+
+.delivery-order-card .order-details {
+  margin-bottom: 25px;
+}
+
+.delivery-order-card .order-details p {
+  margin: 10px 0;
+  color: #555;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.delivery-order-card .order-details strong {
+  color: #333;
+  font-weight: 700;
+}
+
+.delivery-order-card .btn-primary {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  margin-top: 15px;
+}
+
+.delivery-order-card .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(135deg, #2d2d2d, #4a4a4a);
+}
+
+/* Logout Button */
+.navbar-menu .btn-logout {
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 8px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.navbar-menu .btn-logout:hover {
+  background: white;
+  color: #667eea;
+  border-color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
